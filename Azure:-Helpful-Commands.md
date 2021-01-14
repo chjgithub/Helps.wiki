@@ -9,4 +9,7 @@
 
    `Get-AzRoleDefinition | FT Name, Description`
 
-1. 
+1. When you have multiple subsctriptions you can use this command to place you in a specific subscription:
+
+   `Get-AzSubscription -Subscriptionid "[SUBSCRIPTION_ID]" | Select-AzSubscription`
+
