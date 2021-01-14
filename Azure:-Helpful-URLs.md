@@ -70,3 +70,16 @@ https://docs.microsoft.com/en-us/azure/role-based-access-control/role-definition
 ## Add or remove Azure role assignments using Azure PowerShell
 
 https://docs.microsoft.com/en-us/azure/role-based-access-control/role-assignments-powershell
+
+## A Beginner's Guide To Role-Based Access Control on Azure.
+
+https://techcommunity.microsoft.com/t5/azure/a-beginner-s-guide-to-role-based-access-control-on-azure/m-p/1354947
+
+## What are custom roles in Azure?
+
+https://docs.microsoft.com/en-us/learn/modules/create-custom-azure-roles-with-rbac/2-what-are-custom-roles
+
+## List Azure role assignments using Azure PowerShell
+
+https://docs.microsoft.com/en-us/azure/role-based-access-control/role-assignments-list-powershell
+
