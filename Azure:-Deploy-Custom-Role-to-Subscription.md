@@ -1,3 +1,7 @@
+1. Make sure your in the right subscription where you want to deploy the custom role:
+
+   `Get-AzSubscription -Subscriptionid "[SUBSCRIPTION_ID]" | Select-AzSubscription`
+
 1. Assign the location to a variable:
 
    `$location = Read-Host -Prompt "Enter a location (i.e. centralus)"`
@@ -9,10 +13,6 @@
 1. Assign the location to the template file to a variable:
 
    `$templateUri = "https://visionsdiag.blob.core.windows.net/azbuckethunt/template2.json”`
-
-1. Make sure your in the right subscription:
-
-   ``
 
 1. Issue the deployment to your subscription:
 
