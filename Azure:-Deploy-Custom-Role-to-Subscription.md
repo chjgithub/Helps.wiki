@@ -1,3 +1,11 @@
+1. Uploaded template.json to blob storage
+
+1. For this process we are going to use PowerShell.
+
+1. Command used to log into Azure CLI:
+
+   `az login --use-device-code`
+
 1. Make sure your in the right subscription where you want to deploy the custom role:
 
    `Get-AzSubscription -Subscriptionid "[SUBSCRIPTION_ID]" | Select-AzSubscription`
