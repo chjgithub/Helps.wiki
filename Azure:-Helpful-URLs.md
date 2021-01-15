@@ -83,3 +83,12 @@ https://docs.microsoft.com/en-us/learn/modules/create-custom-azure-roles-with-rb
 
 https://docs.microsoft.com/en-us/azure/role-based-access-control/role-assignments-list-powershell
 
+## The Azure PowerShell
+
+https://docs.microsoft.com/en-us/powershell/module/az.resources/new-azdeployment?view=azps-5.3.0
+
+## Azure custom roles
+
+https://docs.microsoft.com/en-us/azure/role-based-access-control/custom-roles
+
+
