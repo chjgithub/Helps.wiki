@@ -20,7 +20,7 @@
 
 1. Assign the location to the template file to a variable:
 
-   `$templateUri = "https://visionsdiag.blob.core.windows.net/azbuckethunt/template2.json”`
+   `$templateUri = "https://[SA_NAME].blob.core.windows.net/[BUCKET_NAME]/template2.json”`
 
 1. Issue the deployment to your subscription:
 
@@ -28,14 +28,14 @@
 
    **Output**:
    ```
-   Id                      : /subscriptions/2bf55f24-7b1a-4b8a-ae79-36e1d132c1da/providers/Microsoft.Resources/deployments/template2
+   Id                      : /subscriptions/[SUBSCRIPTION_ID]/providers/Microsoft.Resources/deployments/template2
    DeploymentName          : template2
    Location                : eastus
    ProvisioningState       : Succeeded
    Timestamp               : 1/14/2021 3:10:09 AM
    Mode                    : Incremental
    TemplateLink            : 
-                             Uri            : https://visionsdiag.blob.core.windows.net/azbuckethunt/template2.json
+                             Uri            : https://[SA_NAME].blob.core.windows.net/[BUCKET_NAME]/template2.json
                              ContentVersion : 1.0.0.0
                           
    Parameters              : 
